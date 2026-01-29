@@ -1,0 +1,70 @@
+.all-fireworks{
+  display: flex;
+  flex-direction: column;
+   align-items: center;
+}
+header{
+    color: orange;
+    padding: 20px;
+    
+
+}
+body{
+    background-image: url(images/background.jpg) ;
+    background-size: auto;
+    background-position: center;
+    text-align: center;
+    color: orange;
+
+     
+    
+}
+
+form input, form textarea, form select, form button{
+    display: block;
+    margin: 10px 0;
+    padding: 20px;
+    width: 250px;
+    max-width: 500px;
+    
+
+
+}
+form{
+   background-image:url(images/SL-040522-49460-54.jpg);
+   background-size: cover;
+   background-repeat: repeat-x;
+   padding: 30px;
+   border-radius: 10px;
+   box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+   width: 300px; /* form width */
+   max-width: 400px; 
+   text-align: center;/*centers text inside heading/button */
+
+}
+.form-container{
+    display: flex;
+    justify-content: center;/*horizantal center */
+    align-items: center;/*vertical cemter */
+    height: 100vh;/* full screen height */
+}
+button{
+    background-color: orange;
+    color: black;
+    border: olive;
+    cursor: pointer; 
+     
+}
+.button{
+    display: flex;
+    justify-content: left;
+}
+footer{
+    font-style: italic;
+    color: orange;
+    font-size: 30px;
+}
+button:hover{
+    background-color: gray;
+}
+
